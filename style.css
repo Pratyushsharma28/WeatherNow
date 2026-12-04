@@ -1,4 +1,16 @@
 
+
+
+
+:root {
+    --bg-color: #0b1120;
+    --card-bg: #172238;
+    --text-color: #ffffff;
+    --muted-text: #94a3b8;
+    --accent-color: #3b82f6;
+}
+
+
 /* Basic reset */
 * {
     margin: 0;
