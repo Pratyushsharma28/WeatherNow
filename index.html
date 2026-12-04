@@ -1,0 +1,140 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>WeatherNow | Weather Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <main class="container">
+
+        <header class="header">
+            <div class="logo">
+                <span class="logo-icon">☀️</span>
+                <h1>WeatherNow</h1>
+            </div>
+            <p>Your daily weather companion</p>
+        </header>
+
+        <section class="search-section">
+            <form id="searchForm">
+                <label for="cityInput">Search for a city</label>
+                <div class="search-box">
+                    <input
+                        type="text"
+                        id="cityInput"
+                        placeholder="Enter city name..."
+                        required
+                    >
+                    <button type="submit">Search</button>
+                </div>
+            </form>
+        </section>
+
+        <section class="current-weather">
+            <div class="weather-location">
+                <div>
+                    <p class="small-heading">CURRENT WEATHER</p>
+                    <h2 id="cityName">New Delhi, India</h2>
+                    <p id="date">Friday, December 4</p>
+                </div>
+                <span class="weather-icon">☀️</span>
+            </div>
+
+            <div class="temperature">
+                <h2>28°</h2>
+                <p>Sunny</p>
+            </div>
+
+            <div class="weather-details">
+                <div class="detail">
+                    <span>💨</span>
+                    <div>
+                        <p>Wind Speed</p>
+                        <h3>12 km/h</h3>
+                    </div>
+                </div>
+
+                <div class="detail">
+                    <span>💧</span>
+                    <div>
+                        <p>Humidity</p>
+                        <h3>45%</h3>
+                    </div>
+                </div>
+
+                <div class="detail">
+                    <span>🌡️</span>
+                    <div>
+                        <p>Feels Like</p>
+                        <h3>30°</h3>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="forecast-section">
+            <div class="section-heading">
+                <h2>7-Day Forecast</h2>
+                <p>Weather for the upcoming days</p>
+            </div>
+
+            <div class="forecast-container">
+
+                <div class="forecast-card">
+                    <h3>Sat</h3>
+                    <span>☀️</span>
+                    <p>30° / 20°</p>
+                </div>
+
+                <div class="forecast-card">
+                    <h3>Sun</h3>
+                    <span>🌤️</span>
+                    <p>29° / 19°</p>
+                </div>
+
+                <div class="forecast-card">
+                    <h3>Mon</h3>
+                    <span>☁️</span>
+                    <p>26° / 18°</p>
+                </div>
+
+                <div class="forecast-card">
+                    <h3>Tue</h3>
+                    <span>🌧️</span>
+                    <p>24° / 17°</p>
+                </div>
+
+                <div class="forecast-card">
+                    <h3>Wed</h3>
+                    <span>⛅</span>
+                    <p>27° / 19°</p>
+                </div>
+
+                <div class="forecast-card">
+                    <h3>Thu</h3>
+                    <span>☀️</span>
+                    <p>31° / 21°</p>
+                </div>
+
+                <div class="forecast-card">
+                    <h3>Fri</h3>
+                    <span>🌤️</span>
+                    <p>28° / 20°</p>
+                </div>
+
+            </div>
+        </section>
+
+        <footer>
+            <p>WeatherNow © 2026 | Built with HTML & CSS</p>
+        </footer>
+
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
