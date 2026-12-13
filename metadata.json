@@ -1,0 +1,5 @@
+{
+  "name": "WeatherNow",
+  "description": "Your daily weather companion — responsive city weather dashboard.",
+  "requestFramePermissions": []
+}

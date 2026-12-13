@@ -22,6 +22,15 @@ const sampleWeather = {
 };
 
 
+// Start with Celsius
+let unit = "C";
+
+// Convert Celsius to Fahrenheit
+function toFahrenheit(celsius) {
+    return Math.round((celsius * 9 / 5) + 32);
+}
+
+
 function getWeatherEmoji(condition) {
 
     if (condition === "sunny") {
@@ -109,8 +118,10 @@ function renderForecast(days) {
 
     });
 }
+
 renderCurrent(sampleWeather.current);
 renderForecast(sampleWeather.daily);
+
 // Celsius and Fahrenheit toggle
 document.getElementById("unitToggle").addEventListener("click", function() {
 
@@ -126,11 +137,24 @@ document.getElementById("unitToggle").addEventListener("click", function() {
     renderForecast(sampleWeather.daily);
 
 });
-// Start with Celsius
-let unit = "C";
 
-// Convert Celsius to Fahrenheit
-function toFahrenheit(celsius) {
-    return Math.round((celsius * 9 / 5) + 32);
-}
+// City search form
+const searchForm = document.getElementById("searchForm");
+const cityInput = document.getElementById("cityInput");
+const searchMessage = document.getElementById("searchMessage");
 
+searchForm.addEventListener("submit", function(event) {
+    event.preventDefault();
+
+    const city = cityInput.value.trim();
+
+    if (city === "") {
+        searchMessage.textContent = "Please enter a city name.";
+        return;
+    }
+
+    sampleWeather.current.city = city;
+    renderCurrent(sampleWeather.current);
+    searchMessage.textContent = `Showing sample weather for ${city}.`;
+    cityInput.value = "";
+});
