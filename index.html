@@ -27,34 +27,36 @@
                         type="text"
                         id="cityInput"
                         placeholder="Enter city name..."
-                        required
                     >
                     <button type="submit">Search</button>
                 </div>
+                <p id="searchMessage" role="status"></p>
             </form>
         </section>
 
         <section class="current-weather">
+
             <div class="weather-location">
                 <div>
                     <p class="small-heading">CURRENT WEATHER</p>
                     <h2 id="cityName">New Delhi, India</h2>
-                    <p id="date">Friday, December 4</p>
+                    <p id="date"></p>
                 </div>
-                <span class="weather-icon">☀️</span>
+                <span class="weather-icon" id="currentIcon">☀️</span>
             </div>
 
             <div class="temperature">
-                <h2>28°</h2>
-                <p>Sunny</p>
+                <h2 id="currentTemp">28°</h2>
+                <p id="currentCondition">Sunny</p>
             </div>
 
             <div class="weather-details">
+
                 <div class="detail">
                     <span>💨</span>
                     <div>
                         <p>Wind Speed</p>
-                        <h3>12 km/h</h3>
+                        <h3 id="windSpeed">12 km/h</h3>
                     </div>
                 </div>
 
@@ -62,7 +64,7 @@
                     <span>💧</span>
                     <div>
                         <p>Humidity</p>
-                        <h3>45%</h3>
+                        <h3 id="humidity">45%</h3>
                     </div>
                 </div>
 
@@ -70,67 +72,33 @@
                     <span>🌡️</span>
                     <div>
                         <p>Feels Like</p>
-                        <h3>30°</h3>
+                        <h3 id="feelsLike">30°</h3>
                     </div>
                 </div>
+
             </div>
+
+            <button type="button" id="unitToggle" class="unit-toggle">
+                Switch to °F
+            </button>
+
         </section>
 
         <section class="forecast-section">
+
             <div class="section-heading">
                 <h2>7-Day Forecast</h2>
                 <p>Weather for the upcoming days</p>
             </div>
 
-            <div class="forecast-container">
-
-                <div class="forecast-card">
-                    <h3>Sat</h3>
-                    <span>☀️</span>
-                    <p>30° / 20°</p>
-                </div>
-
-                <div class="forecast-card">
-                    <h3>Sun</h3>
-                    <span>🌤️</span>
-                    <p>29° / 19°</p>
-                </div>
-
-                <div class="forecast-card">
-                    <h3>Mon</h3>
-                    <span>☁️</span>
-                    <p>26° / 18°</p>
-                </div>
-
-                <div class="forecast-card">
-                    <h3>Tue</h3>
-                    <span>🌧️</span>
-                    <p>24° / 17°</p>
-                </div>
-
-                <div class="forecast-card">
-                    <h3>Wed</h3>
-                    <span>⛅</span>
-                    <p>27° / 19°</p>
-                </div>
-
-                <div class="forecast-card">
-                    <h3>Thu</h3>
-                    <span>☀️</span>
-                    <p>31° / 21°</p>
-                </div>
-
-                <div class="forecast-card">
-                    <h3>Fri</h3>
-                    <span>🌤️</span>
-                    <p>28° / 20°</p>
-                </div>
-
+            <div class="forecast-container" id="forecastContainer">
+                <!-- JavaScript will create the 7 forecast cards here -->
             </div>
+
         </section>
 
         <footer>
-            <p>WeatherNow © 2026 | Built with HTML & CSS</p>
+            <p>WeatherNow © 2026 | Built with HTML, CSS & JavaScript</p>
         </footer>
 
     </main>
@@ -138,3 +106,4 @@
     <script src="script.js"></script>
 </body>
 </html>
+
